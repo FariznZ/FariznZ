@@ -15,7 +15,7 @@
       <!-- KOLOM KIRI -->
       <td width="50%" valign="top">
         <p align="left">
-          Saya seorang developer yang bersemangat untuk menciptakan pengalaman pengguna yang mulus dan solusi backend yang efisien.
+          Saya seorang developer yang bersemangat untuk menciptakan pengalaman pengguna yang mulus yang efisien.
         </p>
         <p align="left">
           <a href="https://github.com/FariznZ" target="_blank">
