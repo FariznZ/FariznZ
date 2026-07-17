@@ -3,7 +3,7 @@
   <!-- ============================================= -->
   <!-- JUDUL DENGAN ANIMASI TEKS MENGETIK (TYPING SVG) -->
   <!-- ============================================= -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F7F7F7&vCenter=true&width=435&lines=Hi+%F0%B1%91%8B%2C+Saya+FariznZ;Fokus+ke+Frontend+%26+Backend;Membangun+Hal+Luar+Biasa" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F7F7F7&vCenter=true&width=435&lines=Hi+%F0%B1%91%8B%2C+Saya+FariznZ;Fokus+ke+Frontend;Membangun+Hal+Luar+Biasa" alt="Typing SVG" />
 
   <br><br>
 
