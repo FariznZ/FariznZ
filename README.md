@@ -3,7 +3,7 @@
   <!-- ============================================= -->
   <!-- JUDUL TEKS MENGETIK -->
   <!-- ============================================= -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F7F7F7&vCenter=true&width=435&lines=Hi+Semuanya%2C+Saya+FariznZ;Fokus+ke+Frontend+%26+Backend;Membangun+Hal+Luar+Biasa" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F7F7F7&vCenter=true&width=435&lines=Hi+Semuanya%2C+Saya+FariznZ;Fokus+ke+Frontend;Membangun+Hal+Luar+Biasa" alt="Typing SVG" />
 
   <br><br>
 
@@ -15,7 +15,7 @@
       <!-- KOLOM KIRI -->
       <td width="45%" valign="top">
         <p align="left">
-          Saya seorang developer yang bersemangat untuk menciptakan pengalaman pengguna yang mulus dan solusi backend yang efisien.
+          Saya seorang developer yang bersemangat untuk menciptakan pengalaman pengguna yang mulus yang efisien.
         </p>
         <!-- SOSIAL MEDIA -->
         <p align="left">
