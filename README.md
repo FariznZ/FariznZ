@@ -39,6 +39,6 @@
   <!-- BAGIAN TECH STACK (IKON SKILL) -->
   <!-- ============================================= -->
   <p><strong>Tech Stack Utama</strong></p>
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,vue,nuxtjs,python,git" alt="My Skills" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,vue,git" alt="My Skills" />
 
 </div>
