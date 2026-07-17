@@ -2,7 +2,7 @@
   <tr>
     <!-- BAGIAN KIRI: Teks Perkenalan -->
     <td width="50%" valign="top">
-      <h3>Halo, saya [Nama Kamu]! 👋</h3>
+      <h3>Halo, saya M.Fariz RizkiPajrian! 👋</h3>
       <p>Fokus mengembangkan aplikasi web terbaik menggunakan teknologi modern.</p>
       <p>🌐 <a href="https://websitekamu.com">Website</a> • 𝕏 <a href="https://x.com/username">Twitter</a></p>
     </td>
