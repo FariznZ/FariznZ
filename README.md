@@ -48,6 +48,6 @@
   <!-- BAGIAN TECH STACK (IKON SKILL) -->
   <!-- ============================================= -->
   <p><strong>Tech Stack Utama</strong></p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,vue,mysql,laravel,git" alt="My Skills" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,vue,mysql,laravel,git" alt="My Skillsasss" />
 
 </div>
