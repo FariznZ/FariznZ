@@ -15,7 +15,7 @@
       <!-- KOLOM KIRI -->
       <td width="45%" valign="top">
         <p align="left">
-          Saya seorang developer yang bersemangat untuk menciptakan pengalaman pengguna yang mulus yang efisien.
+          Saya seorang developer yang akan bersemangat untuk menciptakan pengalaman pengguna yang mulus yang efisien.
         </p>
         <!-- SOSIAL MEDIA -->
         <p align="left">
